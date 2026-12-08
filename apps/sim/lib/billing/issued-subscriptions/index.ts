@@ -20,6 +20,7 @@ export {
 } from './organization-setup'
 export {
   IssuedSubscriptionError,
+  type OwnerMembershipSnapshot,
   readOwnerMembershipSnapshot,
   resolveOwnerOrganizationTx,
 } from './owner-organization'
